@@ -1,0 +1,220 @@
+<!doctype html><html><head><meta charset=utf8><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style></head><body>
+<title>Vighnesh S V portfolio</title>
+<meta name="claude:search" content="Personal portfolio website of Vighnesh S V, an Electronics and Communication Engineering student and developer. Sections cover projects, skills, research, competitive programming, achievements and contact, with animated circuit traces and an arched photo frame with a glowing border.">
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap">
+<style>
+/* Layout: circuit-board portfolio; portrait in a glowing arch, sections wired together by signal lines */
+:root{--bg:#f3f5fa;--panel:#ffffff;--fg:#0d1628;--mute:#51607a;--line:#d5dcea;--copper:#b4591a;--signal:#0b7f90;--on:#ffffff;
+--d:'Space Grotesk',system-ui,sans-serif;--b:Inter,system-ui,sans-serif;--m:'JetBrains Mono',ui-monospace,monospace}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#080e1c;--panel:#101a30;--fg:#e9eefb;--mute:#98a6c4;--line:#233252;--copper:#f2a154;--signal:#43d4e6;--on:#08101f;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#080e1c;--panel:#101a30;--fg:#e9eefb;--mute:#98a6c4;--line:#233252;--copper:#f2a154;--signal:#43d4e6;--on:#08101f;color-scheme:dark}
+html{scroll-behavior:smooth;scroll-padding-top:calc(72px + env(safe-area-inset-top,0px))}
+*{box-sizing:border-box}
+body{background:var(--bg);color:var(--fg);font:16px/1.65 var(--b);overflow-x:hidden}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);z-index:30;background:var(--bg)}
+.wrap{max-width:1080px;margin:0 auto;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+h1,h2,h3{font-family:var(--d);line-height:1.1;margin:0;text-wrap:balance}
+p{margin:0}a{color:inherit}
+:focus-visible{outline:2px solid var(--signal);outline-offset:3px}
+#bar{position:fixed;left:0;top:env(safe-area-inset-top,0px);height:3px;width:100%;background:linear-gradient(90deg,var(--copper),var(--signal));transform-origin:0 0;transform:scaleX(0);z-index:40}
+nav{position:sticky;top:env(safe-area-inset-top,0px);z-index:20;background:color-mix(in srgb,var(--bg) 85%,transparent);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;justify-content:space-between;align-items:center;gap:12px;padding-block:12px}
+.logo{font:700 18px var(--d);text-decoration:none;white-space:nowrap}.logo span{color:var(--copper)}
+.links{display:flex;gap:18px;overflow-x:auto;min-width:0;scrollbar-width:none}
+.links a{text-decoration:none;color:var(--mute);font-size:14px;font-weight:500;padding-block:4px;border-bottom:2px solid transparent;transition:.25s}
+.links a:hover,.links a.on{color:var(--fg);border-color:var(--copper)}
+header{position:relative;overflow:hidden}
+#board{position:absolute;inset:0;width:100%;height:100%;opacity:.8;pointer-events:none}
+.hero{position:relative;display:grid;grid-template-columns:1.3fr 1fr;gap:48px;align-items:center;padding-block:72px}
+.hero>*{min-width:0}
+.status{font:500 13px var(--m);color:var(--signal);display:flex;gap:10px;align-items:center}
+.led{width:9px;height:9px;border-radius:50%;background:var(--signal);animation:blink 1.6s infinite;flex:none}
+@keyframes blink{50%{opacity:.25}}
+h1{font-size:clamp(42px,8vw,82px);letter-spacing:-.03em;margin-block:18px 12px}
+h1 em{font-style:normal;background:linear-gradient(100deg,var(--copper),var(--signal),var(--copper));background-size:200% 100%;-webkit-background-clip:text;background-clip:text;color:transparent;animation:sheen 6s linear infinite}
+@keyframes sheen{to{background-position:-200% 0}}
+.type{font:500 clamp(15px,3.6vw,20px) var(--m);min-height:1.65em;margin-bottom:18px}
+.type::after{content:"▍";color:var(--copper);animation:blink 1s steps(1) infinite}
+.lead{color:var(--mute);max-width:54ch;font-size:17px}
+.btns{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
+.btn{font:600 14px var(--b);text-decoration:none;padding:12px 20px;border-radius:6px;border:1px solid var(--line);background:var(--panel);color:var(--fg);cursor:pointer;transition:transform .2s,border-color .2s,box-shadow .2s}
+.btn:hover{transform:translateY(-3px);border-color:var(--signal);box-shadow:0 10px 24px -12px var(--signal)}
+.btn.main{background:var(--fg);color:var(--bg);border-color:var(--fg)}
+.chip{justify-self:center;width:min(380px,100%);padding:18px;position:relative;animation:float 7s ease-in-out infinite}
+@keyframes float{50%{transform:translateY(-10px)}}
+.pkg{position:relative;aspect-ratio:4/5;border-radius:999px 999px 28px 28px;padding:3px;overflow:hidden;box-shadow:0 30px 70px -25px color-mix(in srgb,var(--signal) 55%,#020818);transition:transform .2s ease-out}
+.pkg::before{content:"";position:absolute;inset:-35%;background:conic-gradient(#f2a154,#43d4e6,#1a2a55,#f2a154);animation:spin 7s linear infinite}
+@keyframes spin{to{transform:rotate(1turn)}}
+.stage{position:absolute;inset:3px;overflow:hidden;border-radius:999px 999px 25px 25px;background:radial-gradient(circle at 50% 36%,#2c6f8f 0,#16294f 38%,#080e1c 75%)}
+.stage::before{content:"";position:absolute;inset:0;background:linear-gradient(#43d4e622 1px,transparent 1px) 0 0/28px 28px,linear-gradient(90deg,#43d4e622 1px,transparent 1px) 0 0/28px 28px}
+.halo{position:absolute;left:11%;right:11%;top:8%;aspect-ratio:1;border-radius:50%;border:1.5px dashed #f2a154aa;animation:spin 30s linear infinite}
+.stage img{position:absolute;bottom:0;left:0;width:100%;height:96%;object-fit:cover;object-position:top;filter:drop-shadow(0 0 14px #43d4e655);transition:transform .5s}
+.pkg:hover img{transform:scale(1.04);transform-origin:bottom}
+.stage::after{content:"";position:absolute;inset:70% 0 0;background:linear-gradient(transparent,#080e1ccc)}
+.badge{position:absolute;z-index:2;background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:8px 14px;font:500 12px var(--m);color:var(--mute);box-shadow:0 14px 30px -14px #020818;animation:float 5s ease-in-out infinite}
+.badge b{display:block;font:700 20px var(--d);color:var(--copper)}
+.badge.one{left:0;bottom:9%}.badge.two{right:0;top:60%;animation-delay:-2.5s}
+section{padding-block:64px;border-top:1px solid var(--line)}
+h2{font-size:clamp(28px,5vw,40px);margin-bottom:8px}
+.sub{color:var(--mute);margin-bottom:32px}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:var(--line);border:1px solid var(--line);border-radius:10px;overflow:hidden}
+.stat{background:var(--panel);padding:22px 18px}.stat b{display:block;font:700 34px var(--d);color:var(--copper);font-variant-numeric:tabular-nums}.stat span{font-size:13px;color:var(--mute)}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:24px;position:relative;overflow:hidden;transition:transform .25s,border-color .25s}
+.card::after{content:"";position:absolute;inset:0;background:radial-gradient(260px at var(--x,-300px) var(--y,-300px),color-mix(in srgb,var(--signal) 16%,transparent),transparent 70%);pointer-events:none}
+.card:hover{transform:translateY(-5px);border-color:var(--signal)}
+.card h3{font-size:21px;margin-bottom:10px}
+.card ul{margin:0;padding-left:18px;color:var(--mute);font-size:14.5px}
+.tag{font:500 12px var(--m);color:var(--signal);margin-bottom:10px}
+.pills{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px}
+.pill{font:500 12.5px var(--m);border:1px solid var(--line);border-radius:4px;padding:5px 10px;transition:.2s}
+.pill:hover{border-color:var(--copper);color:var(--copper);transform:translateY(-2px)}
+.skill h3{font-size:16px}.skill .pills{margin-top:0}
+.time{display:grid;gap:28px;border-left:2px solid var(--line);padding-left:24px}
+.time>div{position:relative}
+.time>div::before{content:"";position:absolute;left:-31px;top:6px;width:12px;height:12px;border-radius:50%;background:var(--bg);border:2px solid var(--copper)}
+.time small{font:500 12.5px var(--m);color:var(--signal)}
+.time p{color:var(--mute)}
+.contact{display:flex;flex-wrap:wrap;gap:12px;align-items:center}
+.mail{font:500 clamp(15px,4.4vw,26px) var(--m);overflow-wrap:anywhere;user-select:all;width:100%;margin-bottom:12px}
+footer{border-top:1px solid var(--line);padding-block:28px;color:var(--mute);font-size:13px}
+.rv.go{animation:rise .7s cubic-bezier(.2,.7,.2,1) both}
+@keyframes rise{from{opacity:0;transform:translateY(28px)}}
+.hero>div>*{animation:rise .8s both}.hero>div>:nth-child(2){animation-delay:.1s}.hero>div>:nth-child(3){animation-delay:.2s}.hero>div>:nth-child(4){animation-delay:.3s}.hero>div>:nth-child(5){animation-delay:.4s}
+@media(max-width:780px){.hero{grid-template-columns:1fr;padding-block:40px;gap:32px}.grid{grid-template-columns:1fr}.stats{grid-template-columns:1fr}nav .wrap{flex-direction:column;align-items:flex-start;gap:6px}.links{max-width:100%}}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+
+<div id="bar"></div>
+<nav><div class="wrap">
+<a class="logo" href="#home">Vighnesh<span>.</span>SV</a>
+<div class="links"><a href="#projects">Projects</a><a href="#skills">Skills</a><a href="#research">Research</a><a href="#coding">Coding</a><a href="#journey">Journey</a><a href="#contact">Contact</a></div>
+</div></nav>
+
+<header id="home">
+<canvas id="board" aria-hidden="true"></canvas>
+<div class="wrap hero">
+<div>
+<p class="status"><span class="led"></span>ECE undergraduate · Coimbatore, India</p>
+<h1>Vighnesh <em>S V</em></h1>
+<p class="type" id="type">Full-stack web developer</p>
+<p class="lead">I study Electronics and Communication Engineering at Karpagam College of Engineering and build software alongside it, from web platforms to Java applications. I practise data structures and algorithms through competitive programming.</p>
+<div class="btns"><a class="btn main" href="#projects">View my projects</a><a class="btn" href="#contact">Get in touch</a></div>
+</div>
+<div class="chip">
+<div class="pkg" id="pkg"><div class="stage"><div class="halo"></div><img src="vighnesh-cut.webp" alt="Portrait of Vighnesh S V"></div></div>
+<div class="badge one"><b>500+</b>problems solved</div>
+<div class="badge two"><b>Top 54</b>Innovex 2026</div>
+</div>
+</div>
+</header>
+
+<main class="wrap">
+<section style="border:0;padding-top:24px">
+<div class="stats rv">
+<div class="stat"><b data-n="8.07">8.07</b><span>CGPA, B.E. ECE</span></div>
+<div class="stat"><b data-n="500" data-s="+">500+</b><span>Problems solved</span></div>
+<div class="stat"><b data-n="1320">1320</b><span>CodeChef rating</span></div>
+</div>
+</section>
+
+<section id="projects">
+<h2>Projects</h2><p class="sub">Things I have built and am building.</p>
+<div class="grid">
+<article class="card rv"><p class="tag">Full-stack · in development</p><h3>SkillBridge</h3><ul><li>Placement support platform connecting student skills with industry requirements</li><li>Registration, authentication and role-based access for students, coordinators and recruiters</li><li>Resume upload and skill extraction design</li><li>Working on job-skill matching and skill-gap recommendations</li></ul></article>
+<article class="card rv"><p class="tag">Java · console application</p><h3>Inventory Billing System</h3><ul><li>Manages stock details and billing operations</li><li>Organised with object-oriented programming concepts</li><li>Calculates bill totals and maintains inventory records</li></ul><div class="pills"><span class="pill">Java</span><span class="pill">OOP</span></div></article>
+<article class="card rv"><p class="tag">Web development</p><h3>Personal Portfolio Website</h3><ul><li>Showcases technical skills, projects and achievements</li><li>Responsive, interactive interface</li></ul><div class="pills"><span class="pill">HTML</span><span class="pill">CSS</span><span class="pill">JavaScript</span></div></article>
+<article class="card rv"><p class="tag">Web development</p><h3>Online Food Delivery Webpage</h3><ul><li>Interactive, user-friendly food delivery interface</li><li>Structured and styled with Bootstrap</li></ul><div class="pills"><span class="pill">HTML</span><span class="pill">CSS</span><span class="pill">JavaScript</span><span class="pill">Bootstrap</span></div></article>
+</div>
+</section>
+
+<section id="skills">
+<h2>Technical skills</h2><p class="sub">Languages, tools and core concepts.</p>
+<div class="grid">
+<div class="card skill rv"><h3>Programming</h3><div class="pills"><span class="pill">C</span><span class="pill">C++</span><span class="pill">Java</span><span class="pill">Python</span></div></div>
+<div class="card skill rv"><h3>Web development</h3><div class="pills"><span class="pill">React</span><span class="pill">JavaScript</span><span class="pill">HTML</span><span class="pill">CSS</span><span class="pill">Bootstrap</span></div></div>
+<div class="card skill rv"><h3>Hardware and simulation</h3><div class="pills"><span class="pill">Verilog HDL</span><span class="pill">MATLAB</span><span class="pill">Simulink</span></div></div>
+<div class="card skill rv"><h3>Database and tools</h3><div class="pills"><span class="pill">MySQL</span><span class="pill">Git</span><span class="pill">VS Code</span><span class="pill">Eclipse</span></div></div>
+<div class="card skill rv"><h3>Core concepts</h3><div class="pills"><span class="pill">Data Structures and Algorithms</span><span class="pill">OOP</span><span class="pill">Problem solving</span></div></div>
+<div class="card skill rv"><h3>Additional qualification</h3><div class="pills"><span class="pill">English Typewriting, Junior and Senior (TN Govt.)</span></div></div>
+</div>
+</section>
+
+<section id="research">
+<h2>Research</h2><p class="sub">Aspect-based sentiment analysis.</p>
+<article class="card rv"><p class="tag">Research project</p><h3>Enhancing IACSNet with DistilBERT and aspect-aware attention</h3><ul><li>Explored integrating DistilBERT with IACSNet for efficient aspect-based sentiment analysis</li><li>Studied transformer language representations and aspect-aware attention</li><li>Explored an approach to improve classification efficiency while keeping contextual relevance</li></ul></article>
+</section>
+
+<section id="coding">
+<h2>Competitive programming</h2><p class="sub">Contests, practice and certifications.</p>
+<div class="grid">
+<article class="card rv"><h3>Contests and practice</h3><ul><li>Participated in ICPC Asia West Online Round 2026, Amritapuri Region</li><li>CodeChef rating of 1320 through coding contests</li><li>500+ problems solved</li></ul></article>
+<article class="card rv"><h3>Certifications</h3><ul><li>Problem Solving (Basic), HackerRank</li><li>Learn Java, CodeChef</li><li>Data Structures and Algorithms topic certificates, CodeChef</li><li>Advanced Diploma in Python Programming (C, C++, Python), CSC Computer Software College</li><li>MATLAB Onramp and Simulink Onramp, MathWorks</li></ul></article>
+</div>
+</section>
+
+<section id="journey">
+<h2>Journey</h2><p class="sub">Leadership, achievements and education.</p>
+<div class="time">
+<div class="rv"><small>Present</small><h3>President, Quantum Circuits Club</h3><p>Leading the college technical club and its community engagement at Karpagam College of Engineering.</p></div>
+<div class="rv"><small>2026</small><h3>Top 54 teams, Innovex 2026</h3><p>24-hour project hackathon organised by Karpagam College of Engineering.</p></div>
+<div class="rv"><small>2025 – present</small><h3>B.E. Electronics and Communication Engineering</h3><p>Karpagam College of Engineering, Coimbatore. CGPA 8.07.</p></div>
+<div class="rv"><small>2023 – 2025</small><h3>CBSE Class XII and X</h3><p>Sakthi Vinayakar Hindu Vidyalaya, Thoothukudi. Class XII (Mathematics and Biology) 75.20%, Class X 86.40%.</p></div>
+</div>
+</section>
+
+<section id="contact">
+<h2>Let’s connect</h2><p class="sub">Open to conversations about projects and opportunities.</p>
+<p class="mail" id="mail">vighneshtut@gmail.com</p>
+<div class="contact">
+<button class="btn main" id="copy" type="button">Copy email</button>
+<a class="btn" href="https://linkedin.com/in/vighnesh-s-v-9a57b337a" target="_blank" rel="noopener">LinkedIn</a>
+<a class="btn" href="https://github.com/vighnesh-spec" target="_blank" rel="noopener">GitHub</a>
+</div>
+</section>
+<footer>© <span id="yr">2026</span> Vighnesh S V</footer>
+</main>
+
+<script>
+const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
+const still=matchMedia('(prefers-reduced-motion: reduce)').matches;
+$('#yr').textContent=new Date().getFullYear();
+$('#copy').onclick=e=>{const b=e.target,sel=()=>{getSelection().selectAllChildren($('#mail'));b.textContent='Email selected'};
+try{navigator.clipboard.writeText('vighneshtut@gmail.com').then(()=>b.textContent='Email copied',sel)}catch(_){sel()}};
+function onScroll(){const h=document.documentElement;$('#bar').style.transform=`scaleX(${scrollY/Math.max(1,h.scrollHeight-innerHeight)})`;
+let c='';$$('section[id]').forEach(s=>{if(s.getBoundingClientRect().top<innerHeight*.4)c=s.id});
+$$('.links a').forEach(a=>a.classList.toggle('on',a.hash==='#'+c))}
+addEventListener('scroll',onScroll,{passive:true});onScroll();
+$$('.card').forEach(c=>c.onpointermove=e=>{const r=c.getBoundingClientRect();c.style.setProperty('--x',e.clientX-r.left+'px');c.style.setProperty('--y',e.clientY-r.top+'px')});
+if(!still){
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting)return;io.unobserve(e.target);
+if(e.target.getBoundingClientRect().top>60)e.target.classList.add('go');
+e.target.querySelectorAll('[data-n]').forEach(el=>{const n=+el.dataset.n,d=n%1?2:0,t0=performance.now();
+(function f(t){const p=Math.max(0,Math.min(1,(t-t0)/1400));el.textContent=(n*(1-(1-p)**3)).toFixed(d)+(el.dataset.s||'');if(p<1)requestAnimationFrame(f)})(t0)})}),{threshold:.15});
+$$('.rv').forEach(el=>{el.addEventListener('animationend',()=>el.classList.remove('go'));io.observe(el)});
+const roles=['Full-stack web developer','Competitive programmer','ECE engineer in the making','President, Quantum Circuits Club'];
+let r=0,i=roles[0].length,dir=-1;
+(function tick(){const w=roles[r];i+=dir;$('#type').textContent=w.slice(0,i);let ms=dir>0?65:30;
+if(i>=w.length){dir=-1;ms=1700}else if(i<=0){dir=1;r=(r+1)%roles.length;ms=250}setTimeout(tick,ms)})();
+const pkg=$('#pkg');pkg.onpointermove=e=>{const b=pkg.getBoundingClientRect();pkg.style.transform=`perspective(800px) rotateY(${((e.clientX-b.left)/b.width-.5)*10}deg) rotateX(${-((e.clientY-b.top)/b.height-.5)*10}deg)`};
+pkg.onpointerleave=()=>pkg.style.transform='';
+}
+/* PCB traces with travelling signal pulses */
+const cv=$('#board'),g=cv.getContext('2d');let W,H,T=[];
+function build(){const d=Math.min(devicePixelRatio||1,2);W=cv.clientWidth;H=cv.clientHeight;cv.width=W*d;cv.height=H*d;g.setTransform(d,0,0,d,0,0);
+T=Array.from({length:W<600?9:18},(_,i)=>{let x=i%2?W:0,y=Math.random()*H;const s=i%2?-1:1,a=40+Math.random()*W*.25,k=(Math.random()<.5?-1:1)*(20+Math.random()*60);
+const p=[[x,y],[x+=s*a,y],[x+=s*Math.abs(k),y+=k],[x+=s*(30+Math.random()*W*.15),y]];
+let len=0;const seg=p.slice(1).map((q,j)=>{const l=Math.hypot(q[0]-p[j][0],q[1]-p[j][1]);len+=l;return l});
+return{p,seg,len,t:Math.random()*len,v:.5+Math.random()}})}
+function at(o,d){for(let j=0;j<o.seg.length;j++){if(d<=o.seg[j]){const f=d/o.seg[j],a=o.p[j],b=o.p[j+1];return[a[0]+(b[0]-a[0])*f,a[1]+(b[1]-a[1])*f]}d-=o.seg[j]}return o.p.at(-1)}
+function draw(){const cs=getComputedStyle(document.documentElement),line=cs.getPropertyValue('--line'),sig=cs.getPropertyValue('--signal');
+g.clearRect(0,0,W,H);for(const o of T){g.strokeStyle=line;g.lineWidth=1.5;g.beginPath();o.p.forEach((q,j)=>j?g.lineTo(...q):g.moveTo(...q));g.stroke();
+const e=o.p.at(-1);g.beginPath();g.arc(e[0],e[1],3.5,0,7);g.stroke();
+g.fillStyle=sig;for(let k=0;k<8;k++){const d=o.t-k*5;if(d<0)continue;g.globalAlpha=1-k/8;const q=at(o,d);g.beginPath();g.arc(q[0],q[1],2,0,7);g.fill()}g.globalAlpha=1;
+o.t=(o.t+o.v*1.6)%(o.len+60)}
+if(!still)requestAnimationFrame(draw)}
+build();draw();addEventListener('resize',()=>{build();if(still)draw()});
+</script>
+
+</body></html>
